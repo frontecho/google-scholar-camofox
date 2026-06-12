@@ -1,6 +1,6 @@
 # google-scholar-camofox
 
-Skill + small CLI for Google Scholar through a local `camofox-browser` REST server.
+Skill for Google Scholar through `camofox-browser` REST API.
 
 Google Scholar has no public API. This tool opens real Google Scholar pages in camofox-browser and extracts result data with `/tabs/:tabId/evaluate`.
 
