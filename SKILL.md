@@ -27,10 +27,9 @@ python3 scripts/gs.py --help
 
 ```text
 SKILL.md
-.env                         # local config
-.env.example                 # config template
-scripts/gs.py                # CLI
-references/design-notes.md   # implementation rules and ID semantics
+.env              # local config
+.env.example      # config template
+scripts/gs.py     # CLI
 ```
 
 ## Config
