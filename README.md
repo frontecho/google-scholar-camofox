@@ -1,6 +1,6 @@
 # google-scholar-camofox
 
-Hermes skill + small CLI for Google Scholar through a local `camofox-browser` REST server.
+Skill + small CLI for Google Scholar through a local `camofox-browser` REST server.
 
 Google Scholar has no public API. This tool opens real Google Scholar pages in camofox-browser and extracts result data with `/tabs/:tabId/evaluate`.
 
@@ -66,15 +66,15 @@ Google Scholar exposes multiple IDs. Do not mix them:
 | `citedBy.id` | `cites=` from Cited by link | `cited-by` |
 | `versions.id` | `cluster=` from All versions link | `versions` |
 
-## Hermes skill install
+## Skill install
 
-This repository itself is the skill directory. To use it from Hermes, symlink it into the Hermes skills tree:
+This repository itself is the skill directory. Symlink it into the skills tree:
 
 ```bash
 ln -s /path/to/google-scholar-camofox ~/.hermes/skills/research/google-scholar-camofox
 ```
 
-In this environment it is installed as:
+Current local setup:
 
 ```text
 ~/.hermes/skills/research/google-scholar-camofox -> /home/hermes/google-scholar-camofox
